@@ -1,0 +1,4 @@
+Weighted family D0, D1, D2 and the recurrence through D6 agree symbolically.
+D2 terms ((power of q, power of t), coefficient): [((0, 1), -32), ((0, 2), -32), ((0, 3), -8), ((1, 1), 32), ((1, 2), 32), ((1, 3), 8), ((2, 1), -8), ((2, 2), -8), ((2, 3), -2)]
+Ordinary rotor with q=t+3 D0, D1, D2 and the recurrence through D6 agree symbolically.
+D2 terms ((power of q, power of t), coefficient): [((0, 0), 1), ((0, 1), 7), ((0, 2), 22), ((0, 3), 41), ((0, 4), 48), ((0, 5), 34), ((0, 6), 13), ((0, 7), 2)]
